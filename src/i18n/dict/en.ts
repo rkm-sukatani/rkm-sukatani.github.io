@@ -730,4 +730,9 @@ export const dict: Record<string, string> = {
   "Kenaikan iuran pendatang dari Rp 600.000 menjadi Rp 1.000.000": "Increase in the newcomer's contribution from Rp 600.000 to Rp 1.000.000",
   "Prioritas: Menengah.": "Priority: Medium.",
   "Belum": "Not yet",
+  "Pemanfaatan lahan TPU Sukatani, dimulai dengan pete": "Use of the TPU Sukatani land, starting with pete (petai)",
+  "Rencana memanfaatkan lahan kosong di TPU Sukatani, dimulai dengan pohon pete.": "A plan to use empty land at TPU Sukatani, starting with pete (petai) trees.",
+  "Penanaman Pohon Berbuah/Rindang di Area TPU": "Planting fruit and shade trees in the TPU area",
+  "Pembukaan rekening bank atas nama RKM": "Opening a bank account in RKM's name",
+  "Pembukaan rekening bank atas nama RKM sesuai dengan persyaratan bank.": "Opening a bank account in RKM's name, in accordance with the bank's requirements.",
 };
