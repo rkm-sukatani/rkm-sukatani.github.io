@@ -726,5 +726,8 @@ export const dict: Record<string, string> = {
   "Penerangan jalan area makam (2025)": "إنارة الطريق في منطقة المقبرة (2025)",
   "Pembongkaran tempat sampah": "إزالة موقع النفايات",
   "Pasang Tanaman Keliling Wates Area TPU (12-12-23)": "زراعة سياج نباتي حول حدود منطقة TPU (12-12-23)",
-  "Kenaikan iuran RKM dari 3.000 menjadi 4.000": "رفع اشتراك RKM من 3.000 إلى 4.000"
+  "Kenaikan iuran RKM dari 3.000 menjadi 4.000": "رفع اشتراك RKM من 3.000 إلى 4.000",
+  "Kenaikan iuran pendatang dari Rp 600.000 menjadi Rp 1.000.000": "زيادة اشتراك القادم من Rp 600.000 إلى Rp 1.000.000",
+  "Prioritas: Menengah.": "الأولوية: متوسطة.",
+  "Belum": "لم يتم",
 };

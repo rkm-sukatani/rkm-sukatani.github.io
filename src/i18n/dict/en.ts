@@ -726,5 +726,8 @@ export const dict: Record<string, string> = {
   "Penerangan jalan area makam (2025)": "Road lighting in the cemetery area (2025)",
   "Pembongkaran tempat sampah": "Removal of the waste site",
   "Pasang Tanaman Keliling Wates Area TPU (12-12-23)": "Planting a boundary hedge around the TPU area (12-12-23)",
-  "Kenaikan iuran RKM dari 3.000 menjadi 4.000": "Increase of RKM dues from 3.000 to 4.000"
+  "Kenaikan iuran RKM dari 3.000 menjadi 4.000": "Increase of RKM dues from 3.000 to 4.000",
+  "Kenaikan iuran pendatang dari Rp 600.000 menjadi Rp 1.000.000": "Increase in the newcomer's contribution from Rp 600.000 to Rp 1.000.000",
+  "Prioritas: Menengah.": "Priority: Medium.",
+  "Belum": "Not yet",
 };

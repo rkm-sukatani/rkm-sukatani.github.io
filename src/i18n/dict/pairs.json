@@ -2442,5 +2442,17 @@
   "Kenaikan iuran RKM dari 3.000 menjadi 4.000": {
     "en": "Increase of RKM dues from 3.000 to 4.000",
     "ar": "رفع اشتراك RKM من 3.000 إلى 4.000"
+  },
+  "Kenaikan iuran pendatang dari Rp 600.000 menjadi Rp 1.000.000": {
+    "en": "Increase in the newcomer's contribution from Rp 600.000 to Rp 1.000.000",
+    "ar": "زيادة اشتراك القادم من Rp 600.000 إلى Rp 1.000.000"
+  },
+  "Prioritas: Menengah.": {
+    "en": "Priority: Medium.",
+    "ar": "الأولوية: متوسطة."
+  },
+  "Belum": {
+    "en": "Not yet",
+    "ar": "لم يتم"
   }
 }
