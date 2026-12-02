@@ -12,6 +12,7 @@ import {
   CatatanSection,
   RencanaSection,
 } from "@/components/home/Sections";
+import { trackPageview } from "@/lib/goatcounter";
 
 const SECTION_PATH_MAP: Record<string, string> = {
   "/tentang": "#tentang",
@@ -64,6 +65,10 @@ function scrollToSectionByPath(path: string) {
 
 export function App() {
   const [currentPath, setCurrentPath] = useState<string>(getInitialPath);
+
+  useEffect(() => {
+    trackPageview(currentPath);
+  }, [currentPath]);
 
   useEffect(() => {
     if (currentPath === "/ad-art") {
