@@ -6,6 +6,7 @@ let lastTrackedPath: string | null = null;
 let retryTimer: number | undefined;
 let retryStarted = 0;
 let gaveUp = false;
+let watchingScript = false;
 
 function canTrack(): boolean {
   if (typeof window === "undefined") return false;
@@ -29,6 +30,10 @@ function stopRetry(): void {
   retryTimer = undefined;
 }
 
+function keepLatestPending(): void {
+  if (pending.length > 1) pending.splice(0, pending.length - 1);
+}
+
 /** Send queued paths if count.js is ready. Never throws if it is missing or broken. */
 function flushReady(): boolean {
   const count = window.goatcounter?.count;
@@ -39,6 +44,7 @@ function flushReady(): boolean {
   for (const path of batch) {
     try {
       count({ path });
+      lastTrackedPath = path;
     } catch {
       gaveUp = true;
       pending.length = 0;
@@ -53,11 +59,22 @@ function onRetry(): void {
   if (flushReady()) return;
   if (performance.now() - retryStarted < GIVE_UP_MS) return;
   stopRetry();
-  pending.length = 0;
+  keepLatestPending();
   gaveUp = true;
 }
 
+function watchScriptLoad(): void {
+  if (watchingScript || typeof document === "undefined") return;
+  const script = document.querySelector("script[data-goatcounter]");
+  if (!script) return;
+  watchingScript = true;
+  script.addEventListener("load", () => {
+    flushReady();
+  }, { once: true });
+}
+
 function ensureRetry(): void {
+  watchScriptLoad();
   if (retryTimer !== undefined) return;
   retryStarted = performance.now();
   retryTimer = window.setInterval(onRetry, RETRY_MS);
@@ -68,16 +85,19 @@ function ensureRetry(): void {
  * The script tag uses no_onload, so this is the only place a view is sent.
  * Repeated calls for the same path are ignored, which also collapses React
  * Strict Mode's double-invoked effect into a single count.
+ * A path is marked tracked only after count() has actually been called, so a
+ * late-loading script can still record the current route after the 8s give-up.
  */
 export function trackPageview(path: string): void {
   if (!canTrack()) return;
   if (!path || path === lastTrackedPath) return;
+  if (pending[pending.length - 1] === path) return;
 
-  lastTrackedPath = path;
   pending.push(path);
   if (flushReady()) return;
   if (gaveUp) {
-    pending.length = 0;
+    keepLatestPending();
+    watchScriptLoad();
     return;
   }
   ensureRetry();
