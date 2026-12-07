@@ -672,8 +672,17 @@ export function CatatanSection() {
           </div>
           <div className="p-5 rounded-2xl bg-slate-50 border border-slate-200">
             <div className="font-bold text-slate-900 mb-2">{t("catatan.membersTitle")}</div>
-            <p className="text-sm text-slate-600">
-              {t("catatan.membersBody")} <Placeholder />
+            <p className="text-sm text-slate-600 space-y-1.5">
+              <span className="block">
+                {t("catatan.memberData")} <Placeholder />
+              </span>
+              <span className="block">
+                {t("catatan.memberCards")}{" "}
+                <span className="text-xs text-emerald-700 font-semibold">({tx("Selesai")})</span>
+              </span>
+              <span className="block">
+                {t("catatan.deceasedNotes")} <Placeholder />
+              </span>
             </p>
           </div>
         </div>

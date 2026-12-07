@@ -164,8 +164,8 @@
     "iuranLabel": "Iuran anggota (per anggota per bulan)",
     "iuranPendatang": "Rp 600.000",
     "iuranSource": "Konfirmasi Burhan, 3 Nov 2026",
-    "saldoKasRkm": "Rp 19.372.163",
-    "lastUpdate": "20 November 2026",
+    "saldoKasRkm": "Rp 19.566.663",
+    "lastUpdate": "2 Desember 2026",
     "rekening": {
       "bankName": "Bank Syariah Indonesia (BSI)",
       "accountNumber": "7203516578",
@@ -175,16 +175,16 @@
     },
     "iuranNote": "Rp 4.000 per anggota per bulan, flat tanpa syarat.",
     "iuranPendatangNote": "Dibayar oleh non-anggota yang dimakamkan di TPU Sukatani.",
-    "laporanRkm": "ringkasan kas di atas (saldo berjalan per 20 November 2026)",
+    "laporanRkm": "ringkasan kas di atas (saldo berjalan per 2 Desember 2026)",
     "laporan": {
-      "periode": "29 September 2023 – 20 November 2026",
-      "asOf": "20 November 2026",
+      "periode": "29 September 2023 – 2 Desember 2026",
+      "asOf": "2 Desember 2026",
       "saldoAwal": "Rp 7.590.000",
       "saldoAwalNote": "Mutasi dari Bpk. Holid ke DZ, 29 September 2023 (awal pencatatan)",
-      "pemasukan": "Rp 27.893.000",
+      "pemasukan": "Rp 28.087.500",
       "pengeluaran": "Rp 16.110.837",
-      "saldoAkhir": "Rp 19.372.163",
-      "source": "Google Sheet \"DKM dan RKM Nurul Falah Sukatani\", tab \"Jurnal - RKM\" (kolom Saldo, saldo berjalan); dibaca 21 November 2026"
+      "saldoAkhir": "Rp 19.566.663",
+      "source": "Google Sheet \"DKM dan RKM Nurul Falah Sukatani\", tab \"Jurnal - RKM\" (kolom Saldo, saldo berjalan); dibaca 7 Desember 2026"
     },
     "adArtCards": [
       {
@@ -242,6 +242,54 @@
   "milestones": [
     {
       "task": "Pendirian RKM dan pembentukan pengurus (4 Agustus 2023, Berita Acara No. 001/RKM/VIII/2023)",
+      "status": "Selesai"
+    },
+    {
+      "task": "Pencetakan Kartu Anggota RKM (1-1-24)",
+      "status": "Selesai"
+    },
+    {
+      "task": "Pembelian 2 Handuk Cadangan",
+      "status": "Selesai"
+    },
+    {
+      "task": "Pembelian Tikar Pandan",
+      "status": "Selesai"
+    },
+    {
+      "task": "Pembelian Sabun Bidara",
+      "status": "Selesai"
+    },
+    {
+      "task": "Pembelian Handuk Cadangan",
+      "status": "Selesai"
+    },
+    {
+      "task": "Pembelian gunting dan meteran untuk pengurusan jenazah",
+      "status": "Selesai"
+    },
+    {
+      "task": "Pembuatan kotak amal di lokasi makam dan di lokasi parkiran",
+      "status": "Selesai"
+    },
+    {
+      "task": "Pembersihan Area Makam",
+      "status": "Selesai"
+    },
+    {
+      "task": "Penerangan jalan area makam (2025)",
+      "status": "Selesai"
+    },
+    {
+      "task": "Pembongkaran tempat sampah",
+      "status": "Selesai"
+    },
+    {
+      "task": "Pasang Tanaman Keliling Wates Area TPU (12-12-23)",
+      "status": "Selesai"
+    },
+    {
+      "task": "Kenaikan iuran RKM dari 3.000 menjadi 4.000",
       "status": "Selesai"
     }
   ],
