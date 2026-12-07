@@ -104,8 +104,8 @@
         "items": [
           2,
           3,
-          9,
-          10
+          8,
+          9
         ]
       }
     },
@@ -139,13 +139,13 @@
     {
       "title": "Sanksi yang Adil",
       "text": "Penetapan sanksi wajib mempertimbangkan jenis pelanggaran, bukti, klarifikasi, dan tingkat tanggung jawab pihak yang bersangkutan. Pemberian sanksi harus mengutamakan keadilan dan tidak boleh dilakukan secara sewenang-wenang.",
-      "source": "ART Pasal 13 ayat (4) dan (5) — Sanksi Organisasi",
+      "source": "ART Pasal 13 ayat (3) dan (4) — Sanksi Organisasi",
       "ref": {
         "part": "ART",
         "pasal": 13,
         "items": [
-          4,
-          5
+          3,
+          4
         ]
       }
     },

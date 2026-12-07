@@ -613,7 +613,7 @@ export const dict: Record<string, string> = {
   "ART Pasal 24 ayat (1), (3) dan (5) — Inventaris Organisasi": "ART Pasal 24 ayat (1), (3) dan (5) — جرد المنظمة",
   "Sanksi yang Adil": "جزاء عادل",
   "Penetapan sanksi wajib mempertimbangkan jenis pelanggaran, bukti, klarifikasi, dan tingkat tanggung jawab pihak yang bersangkutan. Pemberian sanksi harus mengutamakan keadilan dan tidak boleh dilakukan secara sewenang-wenang.": "يجب أن يراعي تحديد الجزاء نوع المخالفة والبيّنة والإيضاح ودرجة مسؤولية صاحب الشأن. ويجب أن يقدم الجزاء العدل وألا يُوقع تعسفًا.",
-  "ART Pasal 13 ayat (4) dan (5) — Sanksi Organisasi": "ART Pasal 13 ayat (4) dan (5) — جزاء المنظمة",
+  "ART Pasal 13 ayat (3) dan (4) — Sanksi Organisasi": "ART Pasal 13 ayat (3) dan (4) — جزاء المنظمة",
   "Kewajiban Melanjutkan Program": "واجب مواصلة البرنامج",
   "ART Pasal 17 ayat (1) — Kewajiban Melanjutkan Program Jangka Panjang & Sistem Evaluasi Konstruktif (keputusan Ketua RKM, 4 Nov 2026)": "ART Pasal 17 ayat (1) — واجب مواصلة البرنامج الطويل ونظام التقييم البنّاء (قرار رئيس RKM، 4 نوفمبر 2026)",
   "Iuran anggota (per anggota per bulan)": "اشتراك العضو (لكل عضو في الشهر)",
