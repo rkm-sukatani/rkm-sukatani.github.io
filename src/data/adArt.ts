@@ -86,18 +86,18 @@ export const adArtData: AdArtDocument = {
   "subtitle": "Aturan Dasar & Tata Tertib Organisasi",
   "organization": "Rukun Kematian Masyarakat (RKM) Kampung Sukatani RW 03",
   "address": "Majelis Nurul Falah, Kp. Sukatani, RT 05 RW 03, Desa Wangunsari, Kecamatan Cisolok, Kabupaten Sukabumi, Provinsi Jawa Barat 43366",
-  "documentYear": "(menyusul) [belum dikonfirmasi: tahun penetapan naskah gabungan; sampul usulan Pak Badar menulis 'TAHUN 2026', Lembar Pengesahannya 4 Agustus 2023]",
-  "establishedDate": "(menyusul) [belum dikonfirmasi: tanggal penetapan naskah gabungan belum ditentukan; usulan Pak Badar menulis 4 Agustus 2023 di Lembar Pengesahan dan 'TAHUN 2026' di sampul, sedangkan naskah dasar (AD/ART DKM) bertanggal 1 November 2026]",
+  "documentYear": "(menyusul)",
+  "establishedDate": "(menyusul)",
   "draftNotice": {
     "title": "Draf gabungan — belum disahkan",
-    "text": "Naskah dasar adalah AD/ART lama yang sebelumnya tayang di situs ini, disesuaikan untuk RKM: DKM diganti RKM dan bagian khusus masjid (TPA, zakat/UPZ, Baitul Mal, pembangunan masjid) dihapus. Poin-poin dari AD/ART usulan Pak Badar Rustandi (Pendiri RKM) yang belum ada di naskah dasar ditambahkan, dan setiap pasal mencantumkan sumbernya. Keputusan Ketua RKM (masa bakti 10 tahun, iuran, santunan, biaya pemakaman, pengurusan jenazah) dipertahankan. Bagian yang belum jelas diberi tanda “belum dikonfirmasi”. Naskah belum berlaku sampai disahkan."
+    "text": "Naskah dasar adalah AD/ART lama yang sebelumnya tayang di situs ini, disesuaikan untuk RKM: DKM diganti RKM dan bagian khusus masjid (TPA, zakat/UPZ, Baitul Mal, pembangunan masjid) dihapus. Poin-poin dari AD/ART usulan Pak Badar Rustandi (Pendiri RKM) yang belum ada di naskah dasar ditambahkan, dan setiap pasal mencantumkan sumbernya. Keputusan Ketua RKM (masa bakti 10 tahun, iuran, santunan, biaya pemakaman, pengurusan jenazah) dipertahankan. Tanggal dan tanda tangan pengesahan masih bertanda “(menyusul)”. Naskah ini masih draf dan belum disahkan."
   },
   "mukadimah": {
     "bismillah": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
     "opening": "Dengan memanjatkan puji syukur kehadirat Allah SWT, serta memohon rahmat dan ridha-Nya, masyarakat Kampung Sukatani RW 03 menyadari bahwa kematian merupakan ketentuan Allah SWT yang pasti dihadapi oleh setiap manusia. Oleh karena itu, penyelenggaraan kewajiban terhadap orang yang meninggal dunia merupakan tanggung jawab keagamaan dan sosial yang perlu dilaksanakan secara bersama-sama.",
     "body": [
       "Dalam kehidupan bermasyarakat, diperlukan suatu wadah yang mampu mengoordinasikan pelayanan kematian, membantu keluarga yang mengalami musibah, serta mengelola fasilitas pemakaman umum secara tertib, terarah, dan bertanggung jawab.",
-      "Atas dasar kesadaran tersebut, masyarakat Kampung Sukatani RW 03 membentuk Rukun Kematian Masyarakat (RKM) dan Pengelolaan Taman Pemakaman Umum (TPU) sebagai organisasi sosial kemasyarakatan yang berlandaskan nilai-nilai ajaran Islam, semangat gotong royong, persaudaraan, kepedulian, dan tanggung jawab bersama.",
+      "Atas dasar kesadaran tersebut, masyarakat Kampung Sukatani RW 03 membentuk Rukun Kematian Masyarakat (RKM) Kampung Sukatani RW 03 sebagai organisasi sosial kemasyarakatan yang berlandaskan nilai-nilai ajaran Islam, semangat gotong royong, persaudaraan, kepedulian, dan tanggung jawab bersama.",
       "Bahwa pengelolaan organisasi merupakan amanah yang harus dilaksanakan dengan penuh kejujuran, keadilan, keterbukaan, dan tanggung jawab. Setiap pengurus wajib menjaga kepercayaan masyarakat serta menjalankan tugas sesuai dengan ketentuan syariat Islam dan aturan organisasi.",
       "Untuk menjamin keberlangsungan organisasi, ketertiban administrasi, kepastian kewenangan, serta pengelolaan keuangan dan aset secara bertanggung jawab, dipandang perlu menetapkan Anggaran Dasar dan Anggaran Rumah Tangga sebagai pedoman penyelenggaraan organisasi.",
       "Dengan mengharap ridha dan pertolongan Allah Subhanahu wa Ta'ala, warga dan pengurus Rukun Kematian Masyarakat (RKM) Kampung Sukatani RW 03 menetapkan Anggaran Dasar dan Anggaran Rumah Tangga (AD/ART) RKM sebagai berikut:"
@@ -118,7 +118,7 @@ export const adArtData: AdArtDocument = {
           "source": "Naskah dasar: AD/ART lama, AD Pasal 1 (disesuaikan untuk RKM; klausul integrasi dengan DKM dihapus)",
           "items": [
             {
-              "text": "Organisasi ini bernama Rukun Kematian Masyarakat (RKM) Kampung Sukatani RW 03, selanjutnya dalam AD/ART ini disebut RKM. [belum dikonfirmasi: nama mengikuti Berita Acara No. 001/RKM/VIII/2023; usulan Pak Badar (Pasal 1) menamai organisasi 'Rukun Kematian Masyarakat (RKM) dan Pengelolaan Taman Pemakaman Umum (TPU)', dan kop Berita Acara juga memuat 'dan Pengelolaan TPU'; perlu dipastikan nama resmi yang dipakai]"
+              "text": "Organisasi ini bernama Rukun Kematian Masyarakat (RKM) Kampung Sukatani RW 03, selanjutnya dalam AD/ART ini disebut RKM."
             }
           ]
         },
@@ -182,7 +182,7 @@ export const adArtData: AdArtDocument = {
           "source": "Naskah dasar: AD/ART lama, AD Pasal 4 (disesuaikan untuk RKM)",
           "items": [
             {
-              "text": "RKM berasaskan Islam yang berpedoman pada Al-Qur'an dan As-Sunnah sesuai dengan pemahaman Ahlussunnah wal Jama'ah. [belum dikonfirmasi: usulan Pak Badar (Pasal 4) berbunyi 'RKM berasaskan Pancasila dan berlandaskan nilai-nilai ajaran agama Islam'; yang dipakai rumusan naskah dasar, perlu dipastikan apakah rumusan Pak Badar ditambahkan]"
+              "text": "RKM berasaskan Islam yang berpedoman pada Al-Qur'an dan As-Sunnah sesuai dengan pemahaman Ahlussunnah wal Jama'ah."
             },
             {
               "text": "Dalam kehidupan berbangsa dan bernegara, RKM mematuhi hukum dan peraturan perundang-undangan yang berlaku di Negara Kesatuan Republik Indonesia sepanjang tidak bertentangan dengan syariat Islam."
@@ -194,7 +194,6 @@ export const adArtData: AdArtDocument = {
           "title": "Doktrin 3 (Tiga) Pilar Nilai Dasar",
           "style": "plain",
           "source": "Naskah dasar: AD/ART lama, AD Pasal 5 (disesuaikan untuk RKM)",
-          "intro": "[belum dikonfirmasi: Doktrin 3 Pilar berasal dari AD/ART DKM; butir khusus masjid (memakmurkan masjid, pendidikan Al-Qur'an anak-anak, kaderisasi imam, pembangunan fisik masjid) dihapus dan sisanya disesuaikan untuk RKM; perlu disetujui]",
           "highlight": true,
           "badge": "Fondasi Utama",
           "items": [
@@ -296,7 +295,7 @@ export const adArtData: AdArtDocument = {
           "source": "Naskah dasar: AD/ART lama, AD Pasal 6 (disesuaikan untuk RKM)",
           "items": [
             {
-              "text": "Terwujudnya RKM Kampung Sukatani RW 03 sebagai wadah pelayanan sosial dan keagamaan masyarakat yang Murni dalam adab dan niat, Mandiri dalam ekonomi dan marwah, serta Tumbuh Berkelanjutan dalam membina generasi rabbani dan masyarakat madani. [belum dikonfirmasi: rumusan visi disesuaikan dari visi DKM: 'Masjid Nurul Falah Sukatani sebagai pusat peradaban umat' diganti 'RKM ... sebagai wadah pelayanan sosial dan keagamaan masyarakat' (frasa dari usulan Pak Badar, Pasal 7); perlu disetujui]"
+              "text": "Terwujudnya RKM Kampung Sukatani RW 03 sebagai wadah pelayanan sosial dan keagamaan masyarakat yang Murni dalam adab dan niat, Mandiri dalam ekonomi dan marwah, serta Tumbuh Berkelanjutan dalam membina generasi rabbani dan masyarakat madani."
             }
           ]
         },
@@ -519,7 +518,7 @@ export const adArtData: AdArtDocument = {
           "source": "Naskah dasar: AD/ART lama, AD Pasal 10 (disesuaikan untuk RKM)",
           "items": [
             {
-              "text": "Musyawarah Tahunan (Musyawarah Ramadhan): Forum evaluasi tahunan, penyampaian laporan pertanggungjawaban program dan keuangan, serta penetapan rencana kerja tahun berjalan yang diselenggarakan setiap bulan Ramadhan. [belum dikonfirmasi: jadwal setiap bulan Ramadhan berasal dari AD/ART DKM; perlu dipastikan apakah RKM memakai jadwal yang sama]"
+              "text": "Musyawarah Tahunan (Musyawarah Ramadhan): Forum evaluasi tahunan, penyampaian laporan pertanggungjawaban program dan keuangan, serta penetapan rencana kerja tahun berjalan yang diselenggarakan setiap bulan Ramadhan."
             },
             {
               "text": "Musyawarah Pleno / Pemilihan Pengurus: Forum tertinggi untuk memilih atau menetapkan Ketua RKM pada akhir masa jabatan atau apabila terjadi kekosongan jabatan."
@@ -637,7 +636,7 @@ export const adArtData: AdArtDocument = {
               "source": "Keputusan Ketua RKM, 4 Nov 2026"
             },
             {
-              "text": "Status Mutlak Aset Wakaf & Infaq: Seluruh lahan, bangunan, material, inventaris, maupun dana yang telah diserahkan kepada RKM sebagai wakaf atau infaq otomatis berstatus milik Allah SWT untuk kemaslahatan umat, sehingga tidak dapat ditarik kembali atau diklaim kepemilikan pribadinya oleh siapapun (baik oleh donatur, ahli waris, maupun pengurus) dalam kondisi apapun. [belum dikonfirmasi: ketentuan status aset wakaf berasal dari AD/ART DKM dan sebelumnya sudah dihapus dari ringkasan aturan di situs; perlu diputuskan apakah dipertahankan untuk RKM, termasuk kaitannya dengan penyelesaian kekayaan saat pembubaran (Pasal 25 ayat (4)) dan status lahan TPU yang belum dikonfirmasi]"
+              "text": "Status Mutlak Aset Wakaf & Infaq: Seluruh lahan, bangunan, material, inventaris, maupun dana yang telah diserahkan kepada RKM sebagai wakaf atau infaq otomatis berstatus milik Allah SWT untuk kemaslahatan umat, sehingga tidak dapat ditarik kembali atau diklaim kepemilikan pribadinya oleh siapapun (baik oleh donatur, ahli waris, maupun pengurus) dalam kondisi apapun."
             }
           ]
         },
@@ -713,7 +712,7 @@ export const adArtData: AdArtDocument = {
           "source": "Tambahan dari usulan Pak Badar (Pasal 18)",
           "items": [
             {
-              "text": "Pembubaran RKM hanya dapat dilakukan melalui musyawarah khusus. [belum dikonfirmasi: 'musyawarah khusus' kini dapat dibaca sebagai Musyawarah Khusus Warga (Pasal 18 ayat (4)), tetapi peserta dan kuorum untuk pembubaran belum diatur; perlu diputuskan apakah memakai kuorum 2/3 seperti perubahan Anggaran Dasar (Pasal 24 ayat (1))]"
+              "text": "Pembubaran RKM hanya dapat dilakukan melalui Musyawarah Khusus Warga dengan kuorum 2/3 sebagaimana Pasal 24 ayat (1)."
             },
             {
               "text": "Keputusan pembubaran harus mempertimbangkan kepentingan masyarakat dan keberlangsungan pelayanan sosial."
@@ -1102,7 +1101,7 @@ export const adArtData: AdArtDocument = {
               "text": "Larangan Tradisi Barbar, Komplotan, & Main Hakim Sendiri: Apabila terdapat seorang pengurus RKM yang melakukan kekhilafan individu, seperti melontarkan bahasa atau ucapan yang dinilai kurang etis bagi warga, maka dilarang keras melakukan penghakiman massa, penggalangan komplotan, penghasutan, petisi liar, keributan sepihak, intimidasi, demonstrasi/gerudukan, atau tradisi barbar di lingkungan kampung."
             },
             {
-              "text": "Wajib Melalui Musyawarah Resmi yang Dihadiri MUI: Tata cara menyikapi atau mengadili dugaan pelanggaran etika pengurus WAJIB ditempuh melalui forum Musyawarah Resmi yang tertib dan WAJIB dihadiri oleh perwakilan Majelis Ulama Indonesia (MUI) setempat sebagai penengah (mediator) serta pemberi pertimbangan hukum syar'i yang netral dan objektif. [belum dikonfirmasi: kewajiban kehadiran perwakilan MUI setempat berasal dari AD/ART DKM; perlu diputuskan apakah tetap berlaku untuk RKM, karena usulan Pak Badar (Pasal 14 ayat (7)) menyerahkan pertimbangan kepada tokoh agama, tokoh masyarakat, atau pihak lain yang disepakati bersama]"
+              "text": "Wajib Melalui Musyawarah Resmi yang Dihadiri MUI: Tata cara menyikapi atau mengadili dugaan pelanggaran etika pengurus WAJIB ditempuh melalui forum Musyawarah Resmi yang tertib dan WAJIB dihadiri oleh perwakilan Majelis Ulama Indonesia (MUI) setempat sebagai penengah (mediator) serta pemberi pertimbangan hukum syar'i yang netral dan objektif."
             },
             {
               "text": "Sanksi Proporsional & Tolok Ukur Kesalahan (Bukan Pidana Fatal = Tidak Boleh Diturunkan): Pengurus yang terbukti melakukan kekhilafan lisan atau etika TIDAK SERTA-MERTA DIBERHENTIKAN dari jabatannya, melainkan dipertimbangkan secara adil dan bijaksana berdasarkan bobot kesalahan individu tersebut:",
@@ -1313,7 +1312,7 @@ export const adArtData: AdArtDocument = {
               "subItems": [
                 "Meminta-minta sumbangan di pinggir jalan raya dengan jaring/kotak (nyapir);",
                 "Mengajukan atau menerima bantuan yang disertai syarat dukungan politik praktis/suara pemilu;",
-                "Menetapkan pungutan wajib dengan nominal paksaan yang memberatkan warga kurang mampu. [belum dikonfirmasi: iuran anggota Rp 4.000 per bulan (Pasal 20 ayat (7)) adalah iuran keanggotaan yang ditetapkan; perlu dipastikan bahwa iuran ini tidak dianggap pungutan paksa, termasuk perlakuan bagi anggota yang kurang mampu]"
+                "Menetapkan pungutan wajib dengan nominal paksaan yang memberatkan warga kurang mampu."
               ]
             },
             {
@@ -1551,7 +1550,7 @@ export const adArtData: AdArtDocument = {
           "source": "Tambahan dari usulan Pak Badar (Pasal 32)",
           "items": [
             {
-              "text": "Perubahan Anggaran Rumah Tangga hanya dapat dilakukan melalui musyawarah organisasi yang sah. [belum dikonfirmasi: peserta dan kuorum musyawarah untuk perubahan Anggaran Rumah Tangga belum diatur; naskah dasar hanya menetapkan kuorum 2/3 untuk perubahan Anggaran Dasar (AD Pasal 24 ayat (1))]"
+              "text": "Perubahan Anggaran Rumah Tangga hanya dapat dilakukan melalui musyawarah organisasi yang sah dengan kuorum 2/3, sebagaimana AD Pasal 24 ayat (1)."
             },
             {
               "text": "Usulan perubahan harus disertai alasan yang jelas serta bukti atau dasar pertimbangan yang dapat dipertanggungjawabkan."
@@ -1688,7 +1687,7 @@ export const adArtData: AdArtDocument = {
       "Dengan ditetapkannya AD/ART ini, seluruh pengurus berkewajiban melaksanakan amanah dan tanggung jawab organisasi sesuai dengan ketentuan yang berlaku."
     ],
     "place": "Kampung Sukatani, Desa Wangunsari, Kecamatan Cisolok, Kabupaten Sukabumi",
-    "date": "(menyusul) [belum dikonfirmasi: tanggal penetapan naskah gabungan belum ditentukan; usulan Pak Badar menulis 4 Agustus 2023 di Lembar Pengesahan dan 'TAHUN 2026' di sampul, sedangkan naskah dasar (AD/ART DKM) bertanggal 1 November 2026]"
+    "date": "(menyusul)"
   },
   "signatories": [
     {

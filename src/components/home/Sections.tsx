@@ -237,7 +237,7 @@ export function LayananSection() {
                 <div className="font-bold text-slate-900">{tx(eq.name)}</div>
                 <p className="text-xs text-slate-600 mt-1 leading-relaxed">{tx(eq.desc)}</p>
                 <div className="text-[11px] text-slate-500 mt-3">
-                  {t("layanan.count")} <Placeholder>{rkm.equipmentInfo.jumlah}</Placeholder>
+                  {t("layanan.count")} {tx(eq.jumlah)}
                 </div>
               </div>
             );

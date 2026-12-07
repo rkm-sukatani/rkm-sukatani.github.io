@@ -5,8 +5,8 @@
   "fullName": "Rukun Kematian Masyarakat (RKM) Kampung Sukatani RW 03",
   "shortName": "RKM Sukatani",
   "nameNote": {
-    "text": "Dokumen pendirian RKM (Berita Acara No. 001/RKM/VIII/2023) menamainya Rukun Kematian Masyarakat (RKM). AD/ART RKM Pasal 1 memakai nama Rukun Kematian Masyarakat (RKM) Kampung Sukatani RW 03; usulan Pak Badar menyebut nama lengkap Rukun Kematian Masyarakat (RKM) dan Pengelolaan Taman Pemakaman Umum (TPU), dan nama resminya masih menunggu konfirmasi.",
-    "source": "Berita Acara No. 001/RKM/VIII/2023; AD Pasal 1"
+    "text": "Nama resmi organisasi adalah Rukun Kematian Masyarakat (RKM) Kampung Sukatani RW 03, sesuai AD Pasal 1. Dokumen pendirian (Berita Acara No. 001/RKM/VIII/2023) menamainya Rukun Kematian Masyarakat (RKM). Nama ini tidak memakai tambahan “dan Pengelolaan Taman Pemakaman Umum (TPU)”.",
+    "source": "Keputusan Ketua RKM, 24 Nov 2026; AD Pasal 1; Berita Acara No. 001/RKM/VIII/2023"
   },
   "address": {
     "place": "Majelis Nurul Falah",
@@ -46,22 +46,25 @@
     ],
     "source": "Berita Acara No. 001/RKM/VIII/2023"
   },
-  "adArtEstablished": "Draf gabungan: tanggal penetapan belum ditentukan (belum dikonfirmasi)",
+  "adArtEstablished": "Draf gabungan: tanggal penetapan (menyusul)",
   "equipment": [
     {
       "name": "Keranda",
       "desc": "Dimiliki RKM. Tercatat sebagai inventaris RKM (harta wakaf/umat).",
-      "icon": "Package"
+      "icon": "Package",
+      "jumlah": "1 unit"
     },
     {
       "name": "Kain Kafan",
       "desc": "Dimiliki RKM.",
-      "icon": "Shirt"
+      "icon": "Shirt",
+      "jumlah": "stok 50 meter"
     },
     {
       "name": "Alat Pemandian",
       "desc": "Dimiliki RKM.",
-      "icon": "Droplets"
+      "icon": "Droplets",
+      "jumlah": "1 set"
     }
   ],
   "rules": [
@@ -323,13 +326,13 @@
     ]
   },
   "officialName": {
-    "name": "Rukun Kematian Masyarakat (RKM)",
-    "source": "Berita Acara No. 001/RKM/VIII/2023; Konfirmasi Ketua RKM, 3 Nov 2026"
+    "name": "Rukun Kematian Masyarakat (RKM) Kampung Sukatani RW 03",
+    "source": "Keputusan Ketua RKM, 24 Nov 2026; AD Pasal 1; Berita Acara No. 001/RKM/VIII/2023"
   },
   "equipmentInfo": {
     "summary": "RKM memiliki keranda, kain kafan, dan alat pemandian.",
-    "jumlah": "(menyusul)",
-    "source": "Konfirmasi Burhan, 3 Nov 2026"
+    "jumlah": "keranda 1 unit; kain kafan stok 50 meter; alat pemandian 1 set",
+    "source": "Konfirmasi Burhan, 3 Nov 2026; Keputusan Ketua RKM, 24 Nov 2026"
   },
   "membership": {
     "basis": "Keanggotaan dihitung per orang.",
