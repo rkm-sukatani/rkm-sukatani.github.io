@@ -94,7 +94,7 @@
     {
       "title": "Pengurusan Jenazah sesuai Syariat",
       "text": "Pengurus wajib memberikan pelayanan secara adil dan tidak diskriminatif. Pelaksanaan pengurusan jenazah dilakukan berdasarkan tuntunan syariat Islam. Pengurusan jenazah sesuai syariat Islam pada hakikatnya merupakan kewajiban keluarga almarhum atau almarhumah masing-masing. Pengurus RKM hanya berwenang menyediakan perwakilan untuk membantu keluarga dalam pengurusan jenazah, yang dipercayakan kepada ustadz atau warga setempat yang berkenan.",
-      "source": "ART Pasal 23 ayat (2), (3), (9) dan (10) — Pelayanan Kematian",
+      "source": "ART Pasal 23 ayat (2), (3), (8) dan (9) — Pelayanan Kematian",
       "ref": {
         "part": "ART",
         "pasal": 23,
@@ -346,7 +346,7 @@
     "place": "TPU Sukatani",
     "anggota": "Gratis untuk anggota.",
     "nonAnggota": "Non-anggota membayar iuran pendatang Rp 600.000.",
-    "source": "Konfirmasi Burhan, 3 Nov 2026; ART Pasal 23 ayat (12)"
+    "source": "Konfirmasi Burhan, 3 Nov 2026; ART Pasal 23 ayat (11)"
   },
   "serviceHours": {
     "text": "24 jam, setiap hari",
@@ -361,9 +361,34 @@
       "Pengurusan jenazah tetap menjadi kewajiban keluarga; RKM membantu dengan menyediakan perwakilan, yaitu ustadz atau warga setempat yang berkenan.",
       "Bagi anggota, santunan Rp 600.000 diserahkan kepada keluarga melalui perwakilan RT."
     ],
-    "source": "Konfirmasi Burhan, 3, 4 & 13 Nov 2026; perwakilan RT: Berita Acara No. 001/RKM/VIII/2023; ART Pasal 23 ayat (9) dan (10); ART Pasal 23 ayat (11)"
+    "source": "Konfirmasi Burhan, 3, 4 & 13 Nov 2026; perwakilan RT: Berita Acara No. 001/RKM/VIII/2023; ART Pasal 23 ayat (8) dan (9); ART Pasal 23 ayat (10)"
   },
-  "programKerjaLain": "(menyusul)",
+  "programKerjaLain": [
+    {
+      "task": "Pemutihan Keanggotaan",
+      "status": "Belum"
+    },
+    {
+      "task": "Penanaman Pohon Berbuah/Rindang di Area TPU",
+      "status": "Belum"
+    },
+    {
+      "task": "Distribusi uang operasional untuk RT",
+      "status": "Belum"
+    },
+    {
+      "task": "Pembelian Pasaran Alumunium",
+      "status": "Belum"
+    },
+    {
+      "task": "Pembuatan Jalur Jalan gang di area makam",
+      "status": "Belum"
+    },
+    {
+      "task": "Kenaikan iuran pendatang dari 600.000 menjadi 1.000.000",
+      "status": "Belum"
+    }
+  ],
   "strukturOrganisasi": {
     "_catatan": "Disalin persis dari 'BERITA ACARA RKM.pdf' (II. SUSUNAN KEPENGURUSAN) sebagai struktur final; nama dan ejaan mengikuti dokumen tersebut.",
     "majelisSyura": {

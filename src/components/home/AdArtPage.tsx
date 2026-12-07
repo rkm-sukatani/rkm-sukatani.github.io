@@ -712,10 +712,30 @@ export function AdArtPage({ onBackToHome }: AdArtPageProps) {
                   </div>
                 ))}
               </div>
-              {adArtData.pengesahan?.signatureNote && (
-                <p className="text-xs text-slate-700 mt-4">
-                  <Translated text={adArtData.pengesahan.signatureNote} showSource={showSource} />
-                </p>
+              {adArtData.mengetahui && adArtData.mengetahui.length > 0 && (
+                <div className="mt-8">
+                  <div className="text-center text-xs font-bold uppercase tracking-wider text-slate-600">{t("adart.mengetahui")}</div>
+                  <div className="grid sm:grid-cols-2 gap-4 mt-3 max-w-2xl mx-auto">
+                    {adArtData.mengetahui.map((sig, i) => (
+                      <div
+                        key={i}
+                        className="p-4 rounded-2xl bg-slate-50 border border-slate-200 flex flex-col justify-between"
+                      >
+                        <div>
+                          <div className="text-[10px] font-bold uppercase tracking-wider text-emerald-700">
+                            {tx(sig.role)}
+                          </div>
+                          <div className="text-sm font-extrabold text-slate-900 mt-1">
+                            {sig.name}
+                          </div>
+                        </div>
+                        <div className="mt-6 pt-3 border-t border-dashed border-slate-300 text-[11px] text-slate-500">
+                          <Marked text={sig.status} />
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                </div>
               )}
             </div>
 

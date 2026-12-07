@@ -20,6 +20,8 @@ const ALLOW = new Set([
   "Burhan Mubarok S.Kom",
   "Angga Maulana",
   "Kholid Muhsin",
+  "Marni S",
+  "Joni Purnama",
   "M. Udu",
   "Ustadz Solehudin",
   "Ustadz Bibin",

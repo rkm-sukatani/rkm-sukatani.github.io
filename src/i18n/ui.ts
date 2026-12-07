@@ -187,6 +187,7 @@ const id = {
   "adart.draftChip": "Draf — belum disahkan ulang",
   "adart.place": "Ditetapkan di:",
   "adart.date": "Pada tanggal:",
+  "adart.mengetahui": "Mengetahui",
   "adart.penutup": "Penutup",
   "adart.banner":
     "Terjemahan tidak resmi untuk membantu pembaca. Naskah bahasa Indonesia adalah sumber. Rujukan pasal (misalnya AD Pasal 21) mengikuti naskah asli dan tidak diubah.",
@@ -384,6 +385,7 @@ const en: Record<UiKey, string> = {
   "adart.draftChip": "Draft — not yet re-ratified",
   "adart.place": "Adopted at:",
   "adart.date": "On:",
+  "adart.mengetahui": "Acknowledged by",
   "adart.penutup": "Closing",
   "adart.banner":
     "Unofficial translation, provided to help readers. The Indonesian text is the source. Article references (for example AD Pasal 21) follow the original and are left unchanged.",
@@ -579,6 +581,7 @@ const ar: Record<UiKey, string> = {
   "adart.draftChip": "مسودة — لم تُعتمد من جديد",
   "adart.place": "أُقر في:",
   "adart.date": "في تاريخ:",
+  "adart.mengetahui": "اطلع عليه",
   "adart.penutup": "الخاتمة",
   "adart.banner":
     "ترجمة غير رسمية لمساعدة القارئ. النص الإندونيسي هو المصدر. وتُبقى الإحالات إلى المواد (مثل AD Pasal 21) كما في الأصل دون تغيير.",

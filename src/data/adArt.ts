@@ -59,9 +59,14 @@ export interface AdArtDocument {
     paragraphs: string[];
     place: string;
     date: string;
-    signatureNote?: string;
   };
   signatories: Array<{
+    role: string;
+    name: string;
+    status: string;
+  }>;
+  /** Pihak "Mengetahui" pada Lembar Pengesahan. */
+  mengetahui?: Array<{
     role: string;
     name: string;
     status: string;
@@ -154,9 +159,6 @@ export const adArtData: AdArtDocument = {
               "text": "Wilayah pelayanan utama RKM meliputi masyarakat Kampung Sukatani RW 03, yang mencakup RT 01, RT 02, RT 03, RT 04, RT 05, dan RT 06."
             },
             {
-              "text": "Keanggotaan RKM tidak terbatas pada warga Kampung Sukatani RW 03. Masyarakat dari luar wilayah tersebut dapat diterima menjadi anggota sepanjang menyatakan kesediaan untuk menaati AD/ART dan ketentuan organisasi. [belum dikonfirmasi: ketentuan serupa juga ada di Pasal 14 ayat (2); dipertahankan, tidak digabung]"
-            },
-            {
               "text": "Pelayanan kepada anggota dari luar wilayah dilaksanakan sesuai ketentuan organisasi, kemampuan RKM, serta hasil musyawarah yang sah."
             },
             {
@@ -202,7 +204,7 @@ export const adArtData: AdArtDocument = {
                 "Mengelola RKM semata-mata lillahi ta'ala.",
                 "Bebas Politisasi: Menolak segala bentuk politik praktis, barter suara, maupun kesepakatan transaksional dengan partai politik atau calon legislatif/eksekutif yang menggadaikan independensi RKM dan marwah warga.",
                 "Musyawarah Beradab: Mengedepankan musyawarah yang santun, terjadwal, fokus pada solusi, dan berkeadilan; serta menolak segala bentuk penghakiman sepihak, fitnah, caci maki, atau intimidasi personal.",
-                "Transparansi Total: Pelaporan keuangan dan program kerja wajib terbuka 100% melalui papan informasi (mading) RKM dan portal web resmi RKM (https://rkm-sukatani.github.io). [belum dikonfirmasi: lokasi papan informasi (mading) RKM belum ditentukan]"
+                "Transparansi Total: Pelaporan keuangan dan program kerja wajib terbuka 100% melalui papan informasi (mading) RKM di dinding gudang di area TPU dan portal web resmi RKM (https://rkm-sukatani.github.io)."
               ]
             },
             {
@@ -409,7 +411,8 @@ export const adArtData: AdArtDocument = {
               "text": "Keanggotaan RKM terbuka bagi masyarakat Kampung Sukatani RW 03 maupun masyarakat dari luar wilayah tersebut."
             },
             {
-              "text": "Calon anggota dari luar wilayah dapat diterima setelah menyatakan kesediaan menaati AD/ART dan memenuhi ketentuan keanggotaan yang ditetapkan organisasi. [belum dikonfirmasi: ketentuan serupa juga ada di Pasal 4 ayat (2); dipertahankan, tidak digabung]"
+              "text": "Masyarakat dari luar wilayah Kampung Sukatani RW 03 dapat diterima menjadi anggota RKM setelah menyatakan kesediaan menaati AD/ART dan memenuhi ketentuan keanggotaan yang ditetapkan organisasi.",
+              "source": "Keputusan Ketua RKM, 7 Des 2026 (menggabungkan AD Pasal 4 ayat (2) lama dan Pasal 14 ayat (2) lama)"
             },
             {
               "text": "Setiap anggota berhak memperoleh pelayanan sesuai ketentuan organisasi."
@@ -1165,9 +1168,6 @@ export const adArtData: AdArtDocument = {
               "text": "Apabila pelanggaran berlanjut, dapat diberikan teguran tertulis."
             },
             {
-              "text": "Terhadap pelanggaran berat dapat dilakukan pemberhentian melalui mekanisme Pasal 10. [belum dikonfirmasi: rujukan 'Pasal 22' pada usulan Pak Badar disesuaikan ke Pasal 10; naskah dasar (Pasal 11 ayat (3)) mengatur pelanggaran fatal melalui pengunduran diri secara terhormat dengan masa transisi, sedangkan usulan Pak Badar menyebut pemberhentian; perlu dipastikan mana yang berlaku]"
-            },
-            {
               "text": "Penetapan sanksi wajib mempertimbangkan jenis pelanggaran, bukti, klarifikasi, dan tingkat tanggung jawab pihak yang bersangkutan."
             },
             {
@@ -1286,7 +1286,7 @@ export const adArtData: AdArtDocument = {
             {
               "text": "Lingkup Program Jangka Panjang yang Wajib Dilanjutkan:",
               "subItems": [
-                "Program Layanan Sosial & Keumatan: Pengelolaan kas satu pintu, pelayanan jenazah, dan pengelolaan Taman Pemakaman Umum (TPU). [belum dikonfirmasi: daftar program kerja jangka panjang RKM belum ditetapkan; butir program kajian/TPA dan pembangunan masjid dihapus, pengelolaan TPU ditambahkan dari usulan Pak Badar]"
+                "Program Layanan Sosial & Keumatan: Pengelolaan kas satu pintu, pelayanan jenazah, dan pengelolaan Taman Pemakaman Umum (TPU)."
               ]
             },
             {
@@ -1435,10 +1435,11 @@ export const adArtData: AdArtDocument = {
               "text": "Setiap penggunaan dan pengelolaan fasilitas TPU harus memperhatikan kepentingan umum."
             },
             {
-              "text": "Penguburan jenazah anggota RKM yang berasal dari luar wilayah Kampung Sukatani RW 03 dapat dilaksanakan di TPU sepanjang tersedia tempat, mendapat persetujuan pengelola sesuai prosedur, serta tidak bertentangan dengan syariat Islam dan ketentuan hukum yang berlaku. [belum dikonfirmasi: ketentuan serupa juga ada di Pasal 23 ayat (5); dipertahankan, tidak digabung]"
+              "text": "Penguburan jenazah anggota RKM yang berasal dari luar wilayah Kampung Sukatani RW 03 dapat dilaksanakan di TPU sepanjang memenuhi ketentuan penggunaan TPU, tersedia tempat, mendapat persetujuan pengelola sesuai prosedur, serta tidak bertentangan dengan syariat Islam dan ketentuan hukum yang berlaku.",
+              "source": "Keputusan Ketua RKM, 7 Des 2026 (menggabungkan ART Pasal 22 ayat (5) lama dan Pasal 23 ayat (5) lama)"
             },
             {
-              "text": "Penguburan jenazah yang bukan anggota RKM atau [belum dikonfirmasi: maksud kata 'atau' perlu dikonfirmasi: apakah juga mencakup anggota RKM dari luar wilayah yang sudah diatur pada ayat (5); teks asli dipertahankan] berasal dari luar wilayah dapat dipertimbangkan berdasarkan keadaan, ketersediaan lahan, ketentuan organisasi, dan keputusan pengurus melalui musyawarah. Pelaksanaannya tidak boleh mengurangi hak anggota atau mengganggu ketertiban TPU."
+              "text": "Penguburan jenazah yang bukan anggota RKM dapat dipertimbangkan berdasarkan keadaan, ketersediaan lahan, ketentuan organisasi, dan keputusan pengurus melalui musyawarah. Pelaksanaannya tidak boleh mengurangi hak anggota atau mengganggu ketertiban TPU."
             },
             {
               "text": "Pengambilan keputusan mengenai perubahan, pemanfaatan, atau pengembangan fasilitas TPU harus melalui musyawarah dan memperhatikan ketentuan hukum yang berlaku."
@@ -1474,9 +1475,6 @@ export const adArtData: AdArtDocument = {
             },
             {
               "text": "Pengurus mengoordinasikan kebutuhan pelayanan sejak adanya laporan kematian sampai dengan proses pemakaman."
-            },
-            {
-              "text": "Jenazah anggota yang berasal dari luar wilayah dapat dimakamkan di TPU RKM sepanjang memenuhi ketentuan penggunaan TPU, tersedia tempat, dan pelaksanaannya tidak bertentangan dengan syariat Islam serta peraturan yang berlaku. [belum dikonfirmasi: ketentuan serupa juga ada di Pasal 22 ayat (5); dipertahankan, tidak digabung]"
             },
             {
               "text": "Pelayanan bagi orang yang bukan anggota dapat diberikan berdasarkan pertimbangan kemanusiaan, kemampuan organisasi, ketersediaan fasilitas, dan keputusan pengurus sesuai mekanisme organisasi."
@@ -1690,8 +1688,7 @@ export const adArtData: AdArtDocument = {
       "Dengan ditetapkannya AD/ART ini, seluruh pengurus berkewajiban melaksanakan amanah dan tanggung jawab organisasi sesuai dengan ketentuan yang berlaku."
     ],
     "place": "Kampung Sukatani, Desa Wangunsari, Kecamatan Cisolok, Kabupaten Sukabumi",
-    "date": "(menyusul) [belum dikonfirmasi: tanggal penetapan naskah gabungan belum ditentukan; usulan Pak Badar menulis 4 Agustus 2023 di Lembar Pengesahan dan 'TAHUN 2026' di sampul, sedangkan naskah dasar (AD/ART DKM) bertanggal 1 November 2026]",
-    "signatureNote": "[belum dikonfirmasi: apakah Lembar Pengesahan perlu 'Mengetahui' Ketua RW 03 (Marni S) dan Kepala Desa Wangunsari (Joni Purnama) seperti pada Berita Acara No. 001/RKM/VIII/2023]"
+    "date": "(menyusul) [belum dikonfirmasi: tanggal penetapan naskah gabungan belum ditentukan; usulan Pak Badar menulis 4 Agustus 2023 di Lembar Pengesahan dan 'TAHUN 2026' di sampul, sedangkan naskah dasar (AD/ART DKM) bertanggal 1 November 2026]"
   },
   "signatories": [
     {
@@ -1712,6 +1709,18 @@ export const adArtData: AdArtDocument = {
     {
       "role": "BENDAHARA",
       "name": "Kholid Muhsin",
+      "status": "Tanda tangan (menyusul)"
+    }
+  ],
+  "mengetahui": [
+    {
+      "role": "KETUA RW 03",
+      "name": "Marni S",
+      "status": "Tanda tangan (menyusul)"
+    },
+    {
+      "role": "KEPALA DESA WANGUNSARI",
+      "name": "Joni Purnama",
       "status": "Tanda tangan (menyusul)"
     }
   ],

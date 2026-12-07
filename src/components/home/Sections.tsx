@@ -19,6 +19,7 @@ import {
   Clock,
   HandCoins,
   Route,
+  Circle,
 } from "lucide-react";
 import rkm from "@/data/rkm.json";
 import { useI18n } from "@/i18n/LanguageContext";
@@ -666,8 +667,18 @@ export function CatatanSection() {
                 </li>
               ))}
             </ul>
-            <div className="text-xs text-slate-500 mt-3">
-              {t("catatan.other")} <Placeholder>{rkm.programKerjaLain}</Placeholder>
+            <div className="mt-4 pt-3 border-t border-slate-200">
+              <div className="text-xs font-semibold text-slate-600 mb-2">{t("catatan.other")}</div>
+              <ul className="space-y-2 text-sm">
+                {rkm.programKerjaLain.map((m) => (
+                  <li key={m.task} className="flex items-start gap-2">
+                    <Circle className="w-4 h-4 text-amber-600 mt-0.5 shrink-0" aria-hidden="true" />
+                    <span>
+                      {tx(m.task)} <span className="text-xs text-amber-800 font-semibold">({tx(m.status)})</span>
+                    </span>
+                  </li>
+                ))}
+              </ul>
             </div>
           </div>
           <div className="p-5 rounded-2xl bg-slate-50 border border-slate-200">
