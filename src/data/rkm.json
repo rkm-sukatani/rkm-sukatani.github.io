@@ -5,8 +5,8 @@
   "fullName": "Rukun Kematian Masyarakat (RKM) Kampung Sukatani RW 03",
   "shortName": "RKM Sukatani",
   "nameNote": {
-    "text": "Dokumen pendirian RKM (Berita Acara No. 001/RKM/VIII/2023) menamainya Rukun Kematian Masyarakat (RKM). AD/ART RKM Pasal 1 memakai nama Rukun Kematian Masyarakat (RKM) Kampung Sukatani RW 03; usulan Pak Badar menyebut nama lengkap Rukun Kematian Masyarakat (RKM) dan Pengelolaan Taman Pemakaman Umum (TPU), dan nama resminya masih menunggu konfirmasi.",
-    "source": "Berita Acara No. 001/RKM/VIII/2023; AD Pasal 1"
+    "text": "Nama resmi organisasi adalah Rukun Kematian Masyarakat (RKM) Kampung Sukatani RW 03, sesuai AD Pasal 1. Dokumen pendirian (Berita Acara No. 001/RKM/VIII/2023) menamainya Rukun Kematian Masyarakat (RKM). Nama ini tidak memakai tambahan “dan Pengelolaan Taman Pemakaman Umum (TPU)”.",
+    "source": "Keputusan Ketua RKM, 24 Nov 2026; AD Pasal 1; Berita Acara No. 001/RKM/VIII/2023"
   },
   "address": {
     "place": "Majelis Nurul Falah",
@@ -46,22 +46,25 @@
     ],
     "source": "Berita Acara No. 001/RKM/VIII/2023"
   },
-  "adArtEstablished": "Draf gabungan: tanggal penetapan belum ditentukan (belum dikonfirmasi)",
+  "adArtEstablished": "Draf gabungan: tanggal penetapan (menyusul)",
   "equipment": [
     {
       "name": "Keranda",
       "desc": "Dimiliki RKM. Tercatat sebagai inventaris RKM (harta wakaf/umat).",
-      "icon": "Package"
+      "icon": "Package",
+      "jumlah": "1 unit"
     },
     {
       "name": "Kain Kafan",
       "desc": "Dimiliki RKM.",
-      "icon": "Shirt"
+      "icon": "Shirt",
+      "jumlah": "stok 50 meter"
     },
     {
       "name": "Alat Pemandian",
       "desc": "Dimiliki RKM.",
-      "icon": "Droplets"
+      "icon": "Droplets",
+      "jumlah": "1 set"
     }
   ],
   "rules": [
@@ -94,15 +97,15 @@
     {
       "title": "Pengurusan Jenazah sesuai Syariat",
       "text": "Pengurus wajib memberikan pelayanan secara adil dan tidak diskriminatif. Pelaksanaan pengurusan jenazah dilakukan berdasarkan tuntunan syariat Islam. Pengurusan jenazah sesuai syariat Islam pada hakikatnya merupakan kewajiban keluarga almarhum atau almarhumah masing-masing. Pengurus RKM hanya berwenang menyediakan perwakilan untuk membantu keluarga dalam pengurusan jenazah, yang dipercayakan kepada ustadz atau warga setempat yang berkenan.",
-      "source": "ART Pasal 23 ayat (2), (3), (9) dan (10) — Pelayanan Kematian",
+      "source": "ART Pasal 23 ayat (2), (3), (8) dan (9) — Pelayanan Kematian",
       "ref": {
         "part": "ART",
         "pasal": 23,
         "items": [
           2,
           3,
-          9,
-          10
+          8,
+          9
         ]
       }
     },
@@ -136,13 +139,13 @@
     {
       "title": "Sanksi yang Adil",
       "text": "Penetapan sanksi wajib mempertimbangkan jenis pelanggaran, bukti, klarifikasi, dan tingkat tanggung jawab pihak yang bersangkutan. Pemberian sanksi harus mengutamakan keadilan dan tidak boleh dilakukan secara sewenang-wenang.",
-      "source": "ART Pasal 13 ayat (4) dan (5) — Sanksi Organisasi",
+      "source": "ART Pasal 13 ayat (3) dan (4) — Sanksi Organisasi",
       "ref": {
         "part": "ART",
         "pasal": 13,
         "items": [
-          4,
-          5
+          3,
+          4
         ]
       }
     },
@@ -299,17 +302,37 @@
         "title": "Pembuatan jalan setapak di tengah lahan RKM",
         "text": "Membuka jalur kecil di tengah lahan RKM sebagai persiapan jalan di masa depan.",
         "status": "Rencana"
+      },
+      {
+        "title": "Kenaikan iuran pendatang dari Rp 600.000 menjadi Rp 1.000.000",
+        "text": "Prioritas: Menengah.",
+        "status": "Belum"
+      },
+      {
+        "title": "Pemanfaatan lahan TPU Sukatani, dimulai dengan pete",
+        "text": "Rencana memanfaatkan lahan kosong di TPU Sukatani, dimulai dengan pohon pete.",
+        "status": "Rencana"
+      },
+      {
+        "title": "Penanaman Pohon Berbuah/Rindang di Area TPU",
+        "text": "Prioritas: Menengah.",
+        "status": "Belum"
+      },
+      {
+        "title": "Pembukaan rekening bank atas nama RKM",
+        "text": "Pembukaan rekening bank atas nama RKM sesuai dengan persyaratan bank.",
+        "status": "Rencana"
       }
     ]
   },
   "officialName": {
-    "name": "Rukun Kematian Masyarakat (RKM)",
-    "source": "Berita Acara No. 001/RKM/VIII/2023; Konfirmasi Ketua RKM, 3 Nov 2026"
+    "name": "Rukun Kematian Masyarakat (RKM) Kampung Sukatani RW 03",
+    "source": "Keputusan Ketua RKM, 24 Nov 2026; AD Pasal 1; Berita Acara No. 001/RKM/VIII/2023"
   },
   "equipmentInfo": {
     "summary": "RKM memiliki keranda, kain kafan, dan alat pemandian.",
-    "jumlah": "(menyusul)",
-    "source": "Konfirmasi Burhan, 3 Nov 2026"
+    "jumlah": "keranda 1 unit; kain kafan stok 50 meter; alat pemandian 1 set",
+    "source": "Konfirmasi Burhan, 3 Nov 2026; Keputusan Ketua RKM, 24 Nov 2026"
   },
   "membership": {
     "basis": "Keanggotaan dihitung per orang.",
@@ -326,7 +349,7 @@
     "place": "TPU Sukatani",
     "anggota": "Gratis untuk anggota.",
     "nonAnggota": "Non-anggota membayar iuran pendatang Rp 600.000.",
-    "source": "Konfirmasi Burhan, 3 Nov 2026; ART Pasal 23 ayat (12)"
+    "source": "Konfirmasi Burhan, 3 Nov 2026; ART Pasal 23 ayat (11)"
   },
   "serviceHours": {
     "text": "24 jam, setiap hari",
@@ -341,9 +364,34 @@
       "Pengurusan jenazah tetap menjadi kewajiban keluarga; RKM membantu dengan menyediakan perwakilan, yaitu ustadz atau warga setempat yang berkenan.",
       "Bagi anggota, santunan Rp 600.000 diserahkan kepada keluarga melalui perwakilan RT."
     ],
-    "source": "Konfirmasi Burhan, 3, 4 & 13 Nov 2026; perwakilan RT: Berita Acara No. 001/RKM/VIII/2023; ART Pasal 23 ayat (9) dan (10); ART Pasal 23 ayat (11)"
+    "source": "Konfirmasi Burhan, 3, 4 & 13 Nov 2026; perwakilan RT: Berita Acara No. 001/RKM/VIII/2023; ART Pasal 23 ayat (8) dan (9); ART Pasal 23 ayat (10)"
   },
-  "programKerjaLain": "(menyusul)",
+  "programKerjaLain": [
+    {
+      "task": "Pemutihan Keanggotaan",
+      "status": "Belum"
+    },
+    {
+      "task": "Penanaman Pohon Berbuah/Rindang di Area TPU",
+      "status": "Belum"
+    },
+    {
+      "task": "Distribusi uang operasional untuk RT",
+      "status": "Belum"
+    },
+    {
+      "task": "Pembelian Pasaran Alumunium",
+      "status": "Belum"
+    },
+    {
+      "task": "Pembuatan Jalur Jalan gang di area makam",
+      "status": "Belum"
+    },
+    {
+      "task": "Kenaikan iuran pendatang dari 600.000 menjadi 1.000.000",
+      "status": "Belum"
+    }
+  ],
   "strukturOrganisasi": {
     "_catatan": "Disalin persis dari 'BERITA ACARA RKM.pdf' (II. SUSUNAN KEPENGURUSAN) sebagai struktur final; nama dan ejaan mengikuti dokumen tersebut.",
     "majelisSyura": {
