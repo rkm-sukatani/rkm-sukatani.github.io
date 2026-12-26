@@ -43,10 +43,10 @@ const ALLOW = new Set([
   "43366",
   "Rp 4.000",
   "Rp 600.000",
-  "Rp 19.566.663",
+  "Rp 19.138.663",
   "Rp 7.590.000",
-  "Rp 28.087.500",
-  "Rp 16.110.837",
+  "Rp 28.259.500",
+  "Rp 16.710.837",
   "Bank Syariah Indonesia (BSI)",
   "7203516578",
   "MASJID NURUL FALAH SUKATANI",
@@ -120,9 +120,9 @@ for (const source of strings) {
 }
 
 const finance = rkm.finance;
-if (finance.saldoKasRkm !== "Rp 19.566.663") problems.push("saldoKasRkm changed");
-if (finance.laporan.saldoAkhir !== "Rp 19.566.663") problems.push("saldoAkhir changed");
-if (finance.lastUpdate !== "2 Desember 2026" || finance.laporan.asOf !== "2 Desember 2026") problems.push("cash date changed");
+if (finance.saldoKasRkm !== "Rp 19.138.663") problems.push("saldoKasRkm changed");
+if (finance.laporan.saldoAkhir !== "Rp 19.138.663") problems.push("saldoAkhir changed");
+if (finance.lastUpdate !== "23 Desember 2026" || finance.laporan.asOf !== "23 Desember 2026") problems.push("cash date changed");
 
 if (problems.length) {
   console.error(problems.slice(0, 40).join("\n"));

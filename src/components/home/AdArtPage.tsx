@@ -1,4 +1,5 @@
 import React, { useState, useMemo } from "react";
+import { flushSync } from "react-dom";
 import {
   Scale,
   BookOpen,
@@ -150,7 +151,23 @@ export function AdArtPage({ onBackToHome }: AdArtPageProps) {
   };
 
   const handlePrint = () => {
+    // Cetak seluruh dokumen: kembalikan tab ke "Semua" dan kosongkan pencarian,
+    // lalu pastikan DOM sudah diperbarui sebelum dialog cetak dibuka.
+    flushSync(() => {
+      setActiveTab("ALL");
+      setSearchQuery("");
+    });
     window.print();
+  };
+
+  // Daftar isi: tampilkan semua bab (tab "Semua", tanpa pencarian) lebih dulu,
+  // supaya bab tujuan ada di DOM saat scrollToBab mencarinya.
+  const scrollToBabFromToc = (id: string) => {
+    flushSync(() => {
+      setActiveTab("ALL");
+      setSearchQuery("");
+    });
+    scrollToBab(id);
   };
 
   const scrollToBab = (id: string) => {
@@ -348,10 +365,7 @@ export function AdArtPage({ onBackToHome }: AdArtPageProps) {
                     <li key={bab.id}>
                       <button
                         type="button"
-                        onClick={() => {
-                          setActiveTab("ALL");
-                          setTimeout(() => scrollToBab(bab.id), 50);
-                        }}
+                        onClick={() => scrollToBabFromToc(bab.id)}
                         className="w-full text-start px-2.5 py-1.5 rounded-lg text-xs text-slate-600 hover:bg-emerald-50 hover:text-emerald-800 transition flex items-start gap-2 cursor-pointer"
                       >
                         <span className="font-mono font-bold text-[10px] text-emerald-700 shrink-0 mt-0.5">
@@ -373,10 +387,7 @@ export function AdArtPage({ onBackToHome }: AdArtPageProps) {
                     <li key={bab.id}>
                       <button
                         type="button"
-                        onClick={() => {
-                          setActiveTab("ALL");
-                          setTimeout(() => scrollToBab(bab.id), 50);
-                        }}
+                        onClick={() => scrollToBabFromToc(bab.id)}
                         className="w-full text-start px-2.5 py-1.5 rounded-lg text-xs text-slate-600 hover:bg-amber-50 hover:text-amber-900 transition flex items-start gap-2 cursor-pointer"
                       >
                         <span className="font-mono font-bold text-[10px] text-amber-700 shrink-0 mt-0.5">
