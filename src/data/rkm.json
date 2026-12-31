@@ -301,7 +301,11 @@
       {
         "title": "Pembuatan jalan setapak di tengah lahan RKM",
         "text": "Membuka jalur kecil di tengah lahan RKM sebagai persiapan jalan di masa depan.",
-        "status": "Rencana"
+        "status": "Rencana",
+        "gambar": {
+          "alt": "Denah lahan RKM berbentuk L: jalan existing di sisi utara dari pintu masuk di timur, jalan setapak usulan yang bercabang ke arah selatan, dan jalan setapak usulan di sisi selatan yang menghubungkannya dengan batas barat.",
+          "keterangan": "Denah kasar jalan setapak (desain awal, tidak berskala)"
+        }
       },
       {
         "title": "Kenaikan iuran pendatang dari Rp 600.000 menjadi Rp 1.000.000",
