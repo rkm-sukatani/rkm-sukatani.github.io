@@ -23,6 +23,7 @@ import {
 } from "lucide-react";
 import rkm from "@/data/rkm.json";
 import denahJalanSetapak from "@/assets/denah-jalan-setapak.webp";
+import ilustrasiIuranPendatang from "@/assets/ilustrasi-iuran-pendatang.webp";
 import { useI18n } from "@/i18n/LanguageContext";
 import { OriginalDetails } from "@/components/i18n/OriginalDetails";
 
@@ -703,6 +704,39 @@ export function CatatanSection() {
   );
 }
 
+const rencanaGambar: Record<string, { src: string; width: number; height: number }> = {
+  "denah-jalan-setapak": { src: denahJalanSetapak, width: 1350, height: 1230 },
+  "ilustrasi-iuran-pendatang": { src: ilustrasiIuranPendatang, width: 1280, height: 720 },
+};
+
+function RencanaGambar({ id, alt, keterangan }: { id: string; alt: string; keterangan: string }) {
+  const { tx } = useI18n();
+  const gambar = rencanaGambar[id];
+  if (!gambar) return null;
+  return (
+    <figure className="mt-4 sm:ps-6">
+      <a
+        href={gambar.src}
+        target="_blank"
+        rel="noopener noreferrer"
+        title={tx(keterangan)}
+        className="block max-w-2xl overflow-hidden rounded-xl border border-slate-200 bg-white hover:border-emerald-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#047857] transition cursor-zoom-in"
+      >
+        <img
+          src={gambar.src}
+          alt={tx(alt)}
+          width={gambar.width}
+          height={gambar.height}
+          loading="lazy"
+          decoding="async"
+          className="block w-full h-auto"
+        />
+      </a>
+      <figcaption className="mt-2 text-xs text-slate-500 leading-relaxed">{tx(keterangan)}</figcaption>
+    </figure>
+  );
+}
+
 export function RencanaSection() {
   const { t, tx } = useI18n();
   return (
@@ -723,28 +757,11 @@ export function RencanaSection() {
               </div>
               <p className="text-xs text-slate-600 leading-relaxed ps-6">{tx(item.text)}</p>
               {"gambar" in item && item.gambar && (
-                <figure className="mt-4 sm:ps-6">
-                  <a
-                    href={denahJalanSetapak}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    title={tx(item.gambar.keterangan)}
-                    className="block max-w-2xl overflow-hidden rounded-xl border border-slate-200 bg-white hover:border-emerald-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#047857] transition cursor-zoom-in"
-                  >
-                    <img
-                      src={denahJalanSetapak}
-                      alt={tx(item.gambar.alt)}
-                      width={1350}
-                      height={1230}
-                      loading="lazy"
-                      decoding="async"
-                      className="block w-full h-auto"
-                    />
-                  </a>
-                  <figcaption className="mt-2 text-xs text-slate-500 leading-relaxed">
-                    {tx(item.gambar.keterangan)}
-                  </figcaption>
-                </figure>
+                <RencanaGambar
+                  id={"id" in item.gambar && item.gambar.id ? item.gambar.id : "denah-jalan-setapak"}
+                  alt={item.gambar.alt}
+                  keterangan={item.gambar.keterangan}
+                />
               )}
             </li>
           ))}
