@@ -1,0 +1,147 @@
+name: PR Screenshots
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+    branches: [main]
+    paths:
+      - "src/**"
+      - "index.html"
+      - "public/**"
+      - "vite.config.ts"
+      - "package.json"
+      - "bun.lock*"
+      - "scripts/pr-screenshots*.ts"
+      - ".github/workflows/pr-screenshots.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pr-screenshots-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  capture:
+    name: Build dan ambil screenshot
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout PR
+        uses: actions/checkout@v7.0.1
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+
+      - name: Checkout base (main)
+        uses: actions/checkout@v7.0.1
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          path: .base
+          persist-credentials: false
+
+      - name: Setup Bun
+        uses: oven-sh/setup-bun@v2.2.0
+        with:
+          bun-version: 1.4.4
+
+      - name: Install PR dependencies
+        run: bun install --frozen-lockfile
+
+      # bun run build = tsc + scripts/check-i18n.ts + vite build
+      - name: Build PR (typecheck, i18n, Vite)
+        run: bun run build
+
+      - name: Build base (main)
+        id: base
+        continue-on-error: true
+        working-directory: .base
+        run: |
+          bun install --frozen-lockfile
+          bun run build
+
+      - name: Warn if base build failed
+        if: steps.base.outcome != 'success'
+        run: |
+          echo "::warning::Build base (main) gagal; hanya screenshot sesudah yang akan diambil."
+          rm -rf .base/dist
+
+      - name: Get Playwright version
+        id: playwright
+        run: echo "version=$(bun -p "require('./node_modules/playwright/package.json').version")" >> "$GITHUB_OUTPUT"
+
+      - name: Cache Playwright browsers
+        id: playwright-cache
+        uses: actions/cache@v6.1.0
+        with:
+          path: ~/.cache/ms-playwright
+          key: ${{ runner.os }}-playwright-${{ steps.playwright.outputs.version }}
+
+      - name: Install Chromium
+        if: steps.playwright-cache.outputs.cache-hit != 'true'
+        run: bunx --no-install playwright install --with-deps chromium
+
+      - name: Install Chromium system libraries
+        if: steps.playwright-cache.outputs.cache-hit == 'true'
+        run: bunx --no-install playwright install-deps chromium
+
+      - name: Take before and after screenshots
+        run: |
+          if [ -f .base/dist/index.html ]; then
+            bun scripts/pr-screenshots.ts --before .base/dist --after dist --out "$RUNNER_TEMP/pr-screenshots"
+          else
+            bun scripts/pr-screenshots.ts --after dist --out "$RUNNER_TEMP/pr-screenshots"
+          fi
+
+      - name: Upload screenshots artifact
+        uses: actions/upload-artifact@v7.0.2
+        with:
+          name: pr-screenshots
+          path: ${{ runner.temp }}/pr-screenshots
+          if-no-files-found: error
+          retention-days: 14
+
+      - name: Note for fork PR
+        if: github.event.pull_request.head.repo.full_name != github.repository
+        run: |
+          echo "PR dari fork: screenshot hanya tersedia sebagai artifact, tanpa komentar otomatis." >> "$GITHUB_STEP_SUMMARY"
+
+  publish:
+    name: Simpan screenshot dan perbarui komentar PR
+    needs: capture
+    if: github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - name: Checkout PR scripts
+        uses: actions/checkout@v7.0.1
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+
+      - name: Setup Bun
+        uses: oven-sh/setup-bun@v2.2.0
+        with:
+          bun-version: 1.4.4
+
+      - name: Download screenshots
+        uses: actions/download-artifact@v8.0.2
+        with:
+          name: pr-screenshots
+          path: ${{ runner.temp }}/pr-screenshots
+
+      - name: Publish screenshots and update PR comment
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SCREENSHOT_DIR: ${{ runner.temp }}/pr-screenshots
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          IS_FORK: ${{ github.event.pull_request.head.repo.full_name != github.repository }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: bun scripts/pr-screenshots-publish.ts
