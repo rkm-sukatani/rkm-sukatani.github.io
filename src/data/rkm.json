@@ -328,6 +328,16 @@
         }
       },
       {
+        "title": "Penanaman Pohon Pembatas Wates Area TPU",
+        "text": "Menanam satu jenis tanaman pembatas yang berukuran kecil di sepanjang semua sisi batas (wates) area TPU Sukatani.",
+        "status": "Rencana",
+        "gambar": {
+          "id": "denah-pohon-pembatas",
+          "alt": "Denah lahan RKM berbentuk L: satu jenis tanaman pembatas berukuran kecil ditanam di sepanjang sisi dalam semua batas (wates) area TPU Sukatani, kecuali di pintu masuk jalan existing di sisi timur laut. Pohon pete usulan berada di sisi dalam jalan existing di utara dan jalan setapak usulan yang menuju selatan serta di sepanjang sisi selatan.",
+          "keterangan": "Denah kasar tanaman pembatas di semua sisi TPU, bersama usulan pohon pete (desain awal, tidak berskala)"
+        }
+      },
+      {
         "title": "Pembukaan rekening bank atas nama RKM",
         "text": "Pembukaan rekening bank atas nama RKM sesuai dengan persyaratan bank.",
         "status": "Rencana"
