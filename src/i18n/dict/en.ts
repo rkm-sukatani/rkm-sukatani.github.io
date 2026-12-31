@@ -707,7 +707,6 @@ export const dict: Record<string, string> = {
   "Belum": "Not yet",
   "Pemanfaatan lahan TPU Sukatani, dimulai dengan pete": "Use of the TPU Sukatani land, starting with pete (petai)",
   "Rencana memanfaatkan lahan kosong di TPU Sukatani, dimulai dengan pohon pete.": "A plan to use empty land at TPU Sukatani, starting with pete (petai) trees.",
-  "Penanaman Pohon Berbuah/Rindang di Area TPU": "Planting fruit and shade trees in the TPU area",
   "Pembukaan rekening bank atas nama RKM": "Opening a bank account in RKM's name",
   "Pembukaan rekening bank atas nama RKM sesuai dengan persyaratan bank.": "Opening a bank account in RKM's name, in accordance with the bank's requirements.",
   "Transparansi Total: Pelaporan keuangan dan program kerja wajib terbuka 100% melalui papan informasi (mading) RKM di dinding gudang di area TPU dan portal web resmi RKM (https://rkm-sukatani.github.io).": "Full transparency: financial reports and work programs must be 100% open through the RKM notice board (mading) on the wall of the storehouse in the TPU area and the official RKM website (https://rkm-sukatani.github.io).",
