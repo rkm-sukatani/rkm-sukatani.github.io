@@ -25,6 +25,7 @@ import rkm from "@/data/rkm.json";
 import denahJalanSetapak from "@/assets/denah-jalan-setapak.webp";
 import ilustrasiIuranPendatang from "@/assets/ilustrasi-iuran-pendatang.webp";
 import denahPohonPete from "@/assets/denah-pohon-pete.webp";
+import denahPohonPembatas from "@/assets/denah-pohon-pembatas.webp";
 import { useI18n } from "@/i18n/LanguageContext";
 import { OriginalDetails } from "@/components/i18n/OriginalDetails";
 
@@ -709,6 +710,7 @@ const rencanaGambar: Record<string, { src: string; width: number; height: number
   "denah-jalan-setapak": { src: denahJalanSetapak, width: 1350, height: 1230 },
   "ilustrasi-iuran-pendatang": { src: ilustrasiIuranPendatang, width: 1280, height: 720 },
   "denah-pohon-pete": { src: denahPohonPete, width: 1350, height: 1230 },
+  "denah-pohon-pembatas": { src: denahPohonPembatas, width: 1350, height: 1230 },
 };
 
 function RencanaGambar({ id, alt, keterangan }: { id: string; alt: string; keterangan: string }) {
