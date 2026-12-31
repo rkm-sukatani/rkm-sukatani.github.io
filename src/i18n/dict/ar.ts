@@ -741,5 +741,7 @@ export const dict: Record<string, string> = {
   "stok 50 meter": "مخزون 50 مترًا",
   "1 set": "1 طقم",
   "keranda 1 unit; kain kafan stok 50 meter; alat pemandian 1 set": "النعش 1 وحدة؛ مخزون الكفن 50 مترًا؛ أدوات التغسيل 1 طقم",
-  "Konfirmasi Burhan, 3 Nov 2026; Keputusan Ketua RKM, 24 Nov 2026": "تأكيد Burhan، 3 نوفمبر 2026؛ قرار رئيس RKM، 24 نوفمبر 2026"
+  "Konfirmasi Burhan, 3 Nov 2026; Keputusan Ketua RKM, 24 Nov 2026": "تأكيد Burhan، 3 نوفمبر 2026؛ قرار رئيس RKM، 24 نوفمبر 2026",
+  "Denah kasar jalan setapak (desain awal, tidak berskala)": "مخطط تقريبي لممر المشاة (تصميم أولي، ليس وفق مقياس الرسم)",
+  "Denah lahan RKM berbentuk L: jalan existing di sisi utara dari pintu masuk di timur, jalan setapak usulan yang bercabang ke arah selatan, dan jalan setapak usulan di sisi selatan yang menghubungkannya dengan batas barat.": "مخطط أرض RKM على شكل حرف L: يمتد الطريق الحالي على الجانب الشمالي من المدخل في الشرق، ويتفرع منه ممر مشاة مقترح يتجه نحو الجنوب، ويصله ممر مشاة مقترح آخر في الجانب الجنوبي بالحد الغربي."
 };
