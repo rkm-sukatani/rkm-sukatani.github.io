@@ -320,7 +320,12 @@
       {
         "title": "Pemanfaatan lahan TPU Sukatani, dimulai dengan pete",
         "text": "Rencana memanfaatkan lahan kosong di TPU Sukatani, dimulai dengan pohon pete.",
-        "status": "Rencana"
+        "status": "Rencana",
+        "gambar": {
+          "id": "denah-pohon-pete",
+          "alt": "Denah lahan RKM berbentuk L: jalan existing di sisi utara dari pintu masuk di timur, jalan setapak usulan menuju selatan dan menyambung ke jalan setapak usulan di sisi selatan, serta pohon pete yang ditanam di sepanjang sisi dalam jalan.",
+          "keterangan": "Denah kasar usulan pohon pete di sisi dalam jalan (desain awal, tidak berskala)"
+        }
       },
       {
         "title": "Pembukaan rekening bank atas nama RKM",
