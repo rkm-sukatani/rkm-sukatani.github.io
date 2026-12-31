@@ -310,7 +310,12 @@
       {
         "title": "Kenaikan iuran pendatang dari Rp 600.000 menjadi Rp 1.000.000",
         "text": "Prioritas: Menengah.",
-        "status": "Belum"
+        "status": "Belum",
+        "gambar": {
+          "id": "ilustrasi-iuran-pendatang",
+          "alt": "Ilustrasi keluarga pendatang menyerahkan amplop kepada pengurus di depan gerbang TPU: Biaya Alokasi Lahan untuk non anggota yang ingin dimakamkan di TPU Sukatani",
+          "keterangan": "Biaya Alokasi Lahan untuk non anggota yang ingin dimakamkan di TPU Sukatani"
+        }
       },
       {
         "title": "Pemanfaatan lahan TPU Sukatani, dimulai dengan pete",
