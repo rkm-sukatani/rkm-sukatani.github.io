@@ -7,6 +7,7 @@ import fs from "node:fs";
 import path from "node:path";
 import type { AddressInfo } from "node:net";
 import { chromium, type Browser } from "playwright";
+import sharp from "sharp";
 
 type Side = "before" | "after";
 type Locale = "id" | "en" | "ar";
@@ -22,6 +23,7 @@ export interface Shot {
 export interface Manifest {
   shots: Shot[];
   available: Record<Side, boolean>;
+  totalBytes?: number;
 }
 
 const MIME: Record<string, string> = {
@@ -55,21 +57,17 @@ function args(): Record<string, string> {
   return out;
 }
 
-/** Halaman utama yang difoto; nama rute dicocokkan dengan SPA_ROUTES di vite.config.ts. */
+/** Satu kali untuk beranda (mencakup keuangan, rencana, dan bagian lain), plus halaman AD/ART. */
 function routesToCapture(): string[] {
   const config = fs.readFileSync(path.resolve(import.meta.dirname, "../vite.config.ts"), "utf8");
   const block = config.match(/const\s+SPA_ROUTES\s*=\s*\[([\s\S]*?)\]/);
   const defined = block
     ? [...block[1].replace(/\/\/.*$/gm, "").matchAll(/["']([^"']+)["']/g)].map((m) => m[1])
     : [];
-  const wanted = ["keuangan", "rencana", "ad-art"];
-  for (const r of wanted) {
-    // "rencana" dilayani lewat fallback SPA meskipun belum ada di daftar.
-    if (!defined.includes(r) && r !== "rencana") {
-      console.warn(`Peringatan: rute ${r} tidak ditemukan di SPA_ROUTES.`);
-    }
+  if (!defined.includes("ad-art")) {
+    console.warn("Peringatan: rute ad-art tidak ditemukan di SPA_ROUTES.");
   }
-  return ["/", ...wanted.map((r) => `/${r}/`)];
+  return ["/", "/ad-art/"];
 }
 
 function serve(dist: string): Promise<{ origin: string; close: () => Promise<void> }> {
@@ -131,9 +129,12 @@ async function main() {
       const id = `${slug}-id-${viewport}`;
       shots.push({ id, route, viewport, locale: "id", file: `${id}.png` });
     }
-    for (const locale of ["en", "ar"] as const) {
-      const id = `beranda-${locale}-${viewport}`;
-      shots.push({ id, route: "/", viewport, locale, file: `${id}.png` });
+    // Terjemahan cukup difoto pada desktop agar jumlah dan ukuran gambar tetap ringkas.
+    if (viewport === "desktop") {
+      for (const locale of ["en", "ar"] as const) {
+        const id = `beranda-${locale}-${viewport}`;
+        shots.push({ id, route: "/", viewport, locale, file: `${id}.png` });
+      }
     }
   }
 
@@ -229,24 +230,22 @@ async function main() {
           });
           // Beri waktu untuk scroll awal aplikasi, lalu selesaikan animasi scroll.
           await page.waitForTimeout(400);
-          await page.evaluate((route) => {
+          await page.evaluate(() => {
             document.documentElement.style.scrollBehavior = "auto";
-            const slug = route === "/" ? "" : route.replaceAll("/", "");
-            const el = slug ? document.getElementById(slug) : null;
-            if (el && slug !== "ad-art") {
-              el.scrollIntoView({ behavior: "instant", block: "start" });
-            } else {
-              window.scrollTo({ top: 0, behavior: "instant" });
-            }
-          }, shot.route);
+            window.scrollTo({ top: 0, behavior: "instant" });
+          });
           await page.waitForTimeout(150);
-          await page.screenshot({
-            path: path.join(out, side, shot.file),
+          const png = await page.screenshot({
             fullPage: true,
             type: "png",
             animations: "disabled",
             caret: "hide",
           });
+          // PNG berpalet: jauh lebih kecil, teks tetap tajam.
+          const compressed = await sharp(png, { limitInputPixels: false })
+            .png({ palette: true, quality: 80, colours: 128, dither: 0, compressionLevel: 9, effort: 7 })
+            .toBuffer();
+          fs.writeFileSync(path.join(out, side, shot.file), compressed);
           if (pageErrors.length) {
             console.warn(`[${side}] ${shot.id}: kesalahan halaman: ${pageErrors.join(" | ")}`);
           }
@@ -265,8 +264,18 @@ async function main() {
     await Promise.all(Object.values(servers).map((s) => s?.close()));
   }
 
-  const manifest: Manifest = { shots, available };
+  let totalBytes = 0;
+  let count = 0;
+  for (const side of ["before", "after"] as const) {
+    if (!available[side]) continue;
+    for (const shot of shots) {
+      totalBytes += fs.statSync(path.join(out, side, shot.file)).size;
+      count++;
+    }
+  }
+  const manifest: Manifest = { shots, available, totalBytes };
   fs.writeFileSync(path.join(out, "manifest.json"), JSON.stringify(manifest, null, 2) + "\n");
+  console.log(`${count} gambar, total ${(totalBytes / 1_000_000).toFixed(2)} MB.`);
   console.log(`Selesai dalam ${((Date.now() - started) / 1000).toFixed(1)} detik.`);
 }
 

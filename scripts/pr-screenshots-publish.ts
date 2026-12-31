@@ -84,6 +84,9 @@ async function main() {
       "",
       "</details>",
     ];
+    if (manifest.totalBytes) {
+      lines.push("", `${images.length} gambar, total ${(manifest.totalBytes / 1_000_000).toFixed(2)} MB.`);
+    }
     if (process.env.RUN_URL) {
       lines.push("", `[Artifact dan log workflow](${process.env.RUN_URL})`);
     }
