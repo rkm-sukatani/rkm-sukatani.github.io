@@ -323,11 +323,6 @@
         "status": "Rencana"
       },
       {
-        "title": "Penanaman Pohon Berbuah/Rindang di Area TPU",
-        "text": "Prioritas: Menengah.",
-        "status": "Belum"
-      },
-      {
         "title": "Pembukaan rekening bank atas nama RKM",
         "text": "Pembukaan rekening bank atas nama RKM sesuai dengan persyaratan bank.",
         "status": "Rencana"
@@ -378,10 +373,6 @@
   "programKerjaLain": [
     {
       "task": "Pemutihan Keanggotaan",
-      "status": "Belum"
-    },
-    {
-      "task": "Penanaman Pohon Berbuah/Rindang di Area TPU",
       "status": "Belum"
     },
     {
